@@ -23,7 +23,7 @@ pub fn run() {
         
     
 
-    println!("{a1} {a2}")
+    println!("ans_1 : {a1} ans_2 : {a2}")
 }
 
 fn input() -> String {
